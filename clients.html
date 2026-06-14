@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+  <div class="site-loader" id="siteLoader">
+    <div class="loader-core">
+      <div class="loader-orbit"></div>
+      <div class="loader-ring"></div>
+      <div class="loader-energy"></div>
+      <div class="loader-logo"><strong>БАШРТС</strong><span>распределительные тепловые сети</span></div>
+    </div>
+  </div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="bg-mesh"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <canvas class="particles-canvas" id="particlesCanvas"></canvas>
+  <div class="toast" id="toast"><strong>БАШРТС</strong><span>Информационный раздел загружен.</span></div>
+
+  <title>БАШРТС — Клиентам</title>
+
+  <header class="topbar" id="topbar">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+      <div class="logo"></div>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="about.html">О компании</a>
+        <a href="clients.html">Клиентам</a>
+        <a href="cabinet.html">Личный кабинет</a>
+        <a href="clients.html#contacts">Контакты</a>
+      </nav>
+      <div class="actions">
+        <a class="btn btn-secondary" href="clients.html">Сервисы</a>
+        <a class="btn btn-primary" href="cabinet.html">Личный кабинет</a>
+        <button class="mobile-toggle" id="mobileToggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-sm" id="services">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow">клиентам</div>
+          <div class="text-bold48">Сервисы и обращения для клиентов</div>
+          <p class="lead">На странице собраны основные сервисы для физических и юридических лиц: передача показаний, оплата услуг, информация о начислениях, ответы на вопросы и формы обращений.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="cabinet.html">Передать показания</a>
+            <a class="btn btn-secondary" href="cabinet.html">Оплатить</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal" style="--delay:.1s">
+          <div class="energy-ring"></div>
+          <div class="energy-ring r2"></div>
+          <div class="photo-wide tilt" data-parallax="0.04"
+            style="min-height:540px; width: 500px; background-size: cover; background-image:url('./assets/img/clients-hero.png')">
+            <div class="photo-content">
+              <div class="text-bold32 _color-white">Сервисы для потребителей БашРТС</div>
+              <p>Передача показаний, оплата услуг, получение справочной информации и отправка обращений доступны в одном разделе.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container clients-hero">
+        <div class="panel reveal">
+          <div class="eyebrow">быстрые действия</div>
+          <div class="text-bold32">Основные действия</div>
+          <div class="quick-actions mt-24">
+            <a class="quick-btn" href="cabinet.html"><strong>Передать показания</strong><span>Для передачи данных приборов учета и работы с лицевым счетом.</span></a>
+            <a class="quick-btn" href="cabinet.html"><strong>Оплатить</strong><span>Для оплаты отопления и горячего водоснабжения.</span></a>
+            <a class="quick-btn" href="#contacts"><strong>Оставить заявку</strong><span>Для вопросов по услугам, начислениям и технологическому присоединению.</span></a>
+          </div>
+        </div>
+        <div class="panel reveal" style="--delay:.08s">
+          <div style="display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap">
+            <div>
+              <div class="eyebrow">оперативная информация</div>
+              <div class="text-bold32">Состояние системы и уведомления</div>
+            </div>
+            <div class="status-pill"><i></i> основные участки работают штатно</div>
+          </div>
+          <div class="mini-map">
+            <div class="heat-line" style="left:14%; top:40%; width:48%; transform:rotate(12deg)"></div>
+            <div class="heat-line" style="left:38%; top:54%; width:34%; transform:rotate(-18deg)"></div>
+            <div class="heat-line" style="left:26%; top:68%; width:42%; transform:rotate(8deg)"></div>
+            <div class="node" style="left:28%; top:38%"></div>
+            <div class="node" style="left:58%; top:48%; animation-delay:.4s"></div>
+            <div class="node" style="left:48%; top:66%; animation-delay:.8s"></div>
+          </div>
+          <div class="incident-list">
+            <div class="incident">
+              <div class="state ok"></div>
+              <div class="display-flex"><strong>Центральный участок</strong><span>работа системы в штатном режиме</span></div>
+              <div class="meta">онлайн</div>
+            </div>
+            <div class="incident">
+              <div class="state warn"></div>
+              <div class="display-flex"><strong>Плановые работы</strong><span>проводятся на отдельных участках сети</span></div>
+              <div class="meta">до 18:00</div>
+            </div>
+            <div class="incident">
+              <div class="state alert"></div>
+              <div class="display-flex"><strong>Обращения клиентов</strong><span>заявка принята в обработку</span></div>
+              <div class="meta">в работе</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <div class="eyebrow">категории потребителей</div>
+            <div class="text-bold48">Физическим и юридическим лицам</div>
+          </div>
+          <p class="lead">Разделы страницы ориентированы на повседневные задачи клиентов: получение информации по услугам, работа с документами, обращениями и подключением объектов.</p>
+        </div>
+        <div class="clients-grid">
+          <article class="card client-card reveal">
+            <div class="icon-badge _w56" style="background-image:url('./assets/img/users.svg')"></div>
+            <div class="text-bold32">Физическим лицам</div>
+            <p class="muted">Передача показаний, начисления, квитанции, уведомления и обращения по услугам теплоснабжения и горячей воды.</p>
+          </article>
+          <article class="card client-card reveal">
+            <div class="icon-badge _w56" style="background-image:url('./assets/img/business.svg')"></div>
+            <div class="text-bold32">Юридическим лицам</div>
+            <p class="muted">Договорная документация, формы заявлений, расчеты и информация по подключению объектов к тепловым сетям.</p>
+          </article>
+          <article class="card client-card reveal">
+            <div class="icon-badge _w56" style="background-image:url('./assets/img/docs.svg')"></div>
+            <div class="text-bold32">Документы и FAQ</div>
+            <p class="muted">Материалы для клиентов, ответы на частые вопросы и документы по наиболее востребованным темам.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" data-tabs>
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <div class="eyebrow">справочная информация</div>
+            <div class="text-bold48">Тарифы, обращения и документы</div>
+          </div>
+          <p class="lead">В разделе собраны основные темы, по которым клиенты чаще всего обращаются в БашРТС.</p>
+        </div>
+        <div class="tabs reveal">
+          <button class="chip active" data-tab-btn="tariffs">Тарифы</button>
+          <button class="chip" data-tab-btn="topics">Темы обращений</button>
+          <button class="chip" data-tab-btn="docs">Документы и справка</button>
+        </div>
+        <div class="tab-panel active reveal" data-tab-panel="tariffs">
+          <div class="tariff-card" data-filter-group>
+            <div class="kpi-strip">
+              <div class="chip active" data-filter="all">Все</div>
+              <div class="chip" data-filter="ufa">Уфа</div>
+              <div class="chip" data-filter="south">Обращения клиентов</div>
+            </div>
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Город</th>
+                  <th>Тариф</th>
+                  <th>Период</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-filter-item="ufa">
+                  <td>Уфа</td>
+                  <td>2 145 ₽/Гкал</td>
+                  <td>2026</td>
+                </tr>
+                <tr data-filter-item="south">
+                  <td>Стерлитамак</td>
+                  <td>2 110 ₽/Гкал</td>
+                  <td>2026</td>
+                </tr>
+                <tr data-filter-item="south">
+                  <td>Салават</td>
+                  <td>2 080 ₽/Гкал</td>
+                  <td>2026</td>
+                </tr>
+                <tr data-filter-item="all">
+                  <td>Нефтекамск</td>
+                  <td>2 095 ₽/Гкал</td>
+                  <td>2026</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="tab-panel" data-tab-panel="topics">
+          <div class="info-grid">
+            <div class="panel">
+              <div class="text-bold20">Передача показаний</div>
+              <p class="muted mt-12">Подача данных приборов учета через личный кабинет и сервисы компании.</p>
+            </div>
+            <div class="panel">
+              <div class="text-bold20">Отсутствие горячей воды</div>
+              <p class="muted mt-12">Информация по отключениям, профилактическим работам и восстановлению подачи услуги.</p>
+            </div>
+            <div class="panel">
+              <div class="text-bold20">Подключение объекта</div>
+              <p class="muted mt-12">Сведения для застройщиков и организаций по технологическому присоединению объектов.</p>
+            </div>
+            <div class="panel">
+              <div class="text-bold20">Договорная работа</div>
+              <p class="muted mt-12">Формы, заявления и порядок взаимодействия с юридическими лицами и управляющими организациями.</p>
+            </div>
+          </div>
+        </div>
+        <div class="tab-panel" data-tab-panel="docs">
+          <div class="info-grid">
+            <div class="panel">
+              <div class="text-bold20">FAQ</div>
+              <p class="muted mt-12">Пояснения по услугам теплоснабжения, начислениям, показаниям и обращениям.</p>
+            </div>
+            <div class="panel">
+              <div class="text-bold20">Формы заявлений</div>
+              <p class="muted mt-12">Документы для населения и организаций по обслуживанию и подключению.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container info-grid">
+        <div class="tariff-card reveal">
+          <div class="eyebrow">частые вопросы</div>
+          <div class="text-bold32">Часто задаваемые вопросы</div>
+          <div class="faq-grid">
+            <div class="faq-item open"><button class="faq-question"><span>Как передать
+                  показания?</span><span>+</span></button>
+              <div class="faq-answer">Через личный кабинет и доступные сервисы передачи данных приборов учета.</div>
+            </div>
+            <div class="faq-item"><button class="faq-question"><span>Где искать тарифы?</span><span>+</span></button>
+              <div class="faq-answer">В соответствующем разделе страницы с тарифной информацией по городам и периодам действия.</div>
+            </div>
+            <div class="faq-item"><button class="faq-question"><span>Как сообщить о
+                  проблеме?</span><span>+</span></button>
+              <div class="faq-answer">Через форму обращения, личный кабинет или иные каналы связи, указанные в разделе контактов.</div>
+            </div>
+          </div>
+        </div>
+        <div class="photo-wide reveal"
+          style="background-image:url('assets/img/inf\ for\ client.jpg')">
+          <div class="photo-content">
+            <h3>Информация для клиентов</h3>
+            <p>На странице собраны основные сведения по услугам, обращениям, тарифам и взаимодействию с клиентами.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <div class="eyebrow">контакты</div>
+            <div class="text-bold48">Контакты БашРТС</div>
+          </div>
+        </div>
+        <div class="contact-wrap reveal">
+          <div class="contact-card">
+            <div class="eyebrow">контактный центр</div>
+            <div class="text-bold32">Способы обращения</div>
+            <p class="muted mt-12">По вопросам теплоснабжения, горячего водоснабжения, начислений и подключений можно использовать основные каналы связи компании.</p>
+            <ul>
+              <li>
+                <div class="contact-icon">☎</div>
+                <div>Контактный центр и прием обращений клиентов</div>
+              </li>
+              <li>
+                <div class="contact-icon">✉</div>
+                <div>Обращения по услугам, начислениям и качеству теплоснабжения</div>
+              </li>
+              <li>
+                <div class="contact-icon">⌂</div>
+                <div>Офисы обслуживания в городах присутствия компании</div>
+              </li>
+            </ul>
+          </div>
+          <div class="contact-card">
+            <form id="contactForm">
+              <div class="field"><input type="text" name="name" placeholder="Ваше имя" required></div>
+              <div class="field"><input type="tel" name="phone" placeholder="Телефон" required></div>
+              <div class="field"><select name="topic" required>
+                  <option value="">Выберите тему</option>
+                  <option>Передача показаний</option>
+                  <option>Оплата</option>
+                  <option>Подключение объекта</option>
+                  <option>Авария / проблема</option>
+                </select></div>
+              <div class="field"><textarea name="message" placeholder="Опишите ваш вопрос"></textarea></div>
+              <button class="btn btn-primary" type="submit">Отправить обращение</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+   <footer class="footer">
+    <div class="container ">
+      <div class="footer-content">
+        <div class="brand">
+          <div class="brand-mark"></div>
+          <a class="brand" href="index.html">
+            <div class="logo"></div>
+          </a>
+          <div class="_m-left">
+            <div class="brand-title">БАШРТС</div>
+            <div class="brand-sub">официальная информация о компании</div>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="about.html">О компании</a>
+          <a href="clients.html">Клиентам</a>
+          <a href="cabinet.html">Личный кабинет</a>
+          <a href="clients.html#contacts">Контакты</a>
+        </div>
+      </div>
+  </footer>
+  <script src="assets/js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+
+  <body>
+    <div class="site-loader" id="siteLoader">
+      <div class="loader-core">
+        <div class="loader-orbit"></div>
+        <div class="loader-ring"></div>
+        <div class="loader-energy"></div>
+        <div class="loader-logo">
+          <strong>БАШРТС</strong><span>распределительные тепловые сети</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <div class="bg-mesh"></div>
+    <div class="cursor-glow" id="cursorGlow"></div>
+    <canvas class="particles-canvas" id="particlesCanvas"></canvas>
+    <div class="toast" id="toast">
+      <strong>БАШРТС</strong><span>Информационный раздел загружен.</span>
+    </div>
+
+    <title>БАШРТС — О компании</title>
+
+    <header class="topbar" id="topbar">
+      <div class="container nav">
+        <a class="brand" href="index.html">
+          <div class="logo"></div>
+        </a>
+        <nav class="nav-links" id="navLinks">
+          <a href="about.html">О компании</a>
+          <a href="clients.html">Клиентам</a>
+          <a href="cabinet.html">Личный кабинет</a>
+          <a href="clients.html#contacts">Контакты</a>
+        </nav>
+        <div class="actions">
+          <a class="btn btn-secondary" href="clients.html">Сервисы</a>
+          <a class="btn btn-primary" href="cabinet.html">Личный кабинет</a>
+          <button class="mobile-toggle" id="mobileToggle">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section-sm">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <div class="eyebrow">о компании</div>
+            <div class="text-bold48">
+              БашРТС — тепловая инфраструктура региона
+            </div>
+            <p class="lead">
+              ООО «БашРТС» осуществляет деятельность в сфере теплоснабжения и
+              горячего водоснабжения на территории Республики Башкортостан.
+              Компания обеспечивает эксплуатацию тепловых сетей и профильных
+              объектов, поддерживает надежную подачу тепловой энергии и
+              взаимодействует с потребителями.
+            </p>
+            <div class="hero-badges">
+              <div class="badge">ресурсоснабжающая компания</div>
+              <div class="badge">инженерная инфраструктура</div>
+              <div class="badge">теплоснабжение и ГВС</div>
+            </div>
+          </div>
+          <div class="hero-visual reveal" style="--delay: 0.1s">
+            <div class="energy-ring"></div>
+            <div class="energy-ring r2"></div>
+            <div
+              class="photo-wide tilt"
+              data-parallax="0.04"
+              style="
+                background-image: url(&quot;./assets/img/about-plant.png&quot;);
+              "
+            >
+              <div class="photo-content">
+                <div class="text-bold32 _color-white">
+                  Производственная система БашРТС
+                </div>
+                <p>
+                  БашРТС объединяет тепловые сети, котельные, центральные
+                  тепловые пункты и насосные станции в единую систему
+                  теплоснабжения городов республики.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="map">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <div class="eyebrow">география</div>
+              <div class="text-bold48">Города присутствия БашРТС</div>
+            </div>
+            <p class="lead">
+              Компания ведет деятельность в нескольких городах Республики
+              Башкортостан, обеспечивая теплоснабжение населения, организаций и
+              социальных объектов.
+            </p>
+          </div>
+          <div class="grid-2">
+            <div class="about-map reveal">
+              <div class="map-grid"></div>
+              <div class="region-shape"></div>
+              <div class="city-point active" style="left: 52%; top: 34%">
+                <div class="dot"></div>
+                <div class="label">
+                  <strong>Уфа</strong
+                  ><span>крупнейший узел теплоснабжения</span>
+                </div>
+              </div>
+              <div class="city-point" style="left: 38%; top: 58%">
+                <div class="dot"></div>
+                <div class="label">
+                  <strong>Стерлитамак</strong
+                  ><span>крупный городской контур</span>
+                </div>
+              </div>
+              <div class="city-point" style="left: 66%; top: 63%">
+                <div class="dot"></div>
+                <div class="label">
+                  <strong>Салават</strong
+                  ><span>значимый промышленный узел</span>
+                </div>
+              </div>
+              <div class="city-point" style="left: 46%; top: 74%">
+                <div class="dot"></div>
+                <div class="label">
+                  <strong>Ишимбай</strong><span>часть единой теплосхемы</span>
+                </div>
+              </div>
+              <div class="city-point" style="left: 74%; top: 30%">
+                <div class="dot"></div>
+                <div class="label">
+                  <strong>Нефтекамск</strong
+                  ><span>северо-западный участок</span>
+                </div>
+              </div>
+            </div>
+            <div class="info-grid reveal" style="--delay: 0.08s">
+              <div class="city-list-card">
+                <div class="text-bold20">Уфа</div>
+                <p class="muted mt-12">
+                  Крупнейший центр присутствия компании с высокой нагрузкой на
+                  систему теплоснабжения.
+                </p>
+              </div>
+              <div class="city-list-card">
+                <div class="text-bold20">Стерлитамак</div>
+                <p class="muted mt-12">
+                  Один из ключевых городов обслуживания с развитой сетью
+                  тепловых коммуникаций.
+                </p>
+              </div>
+              <div class="city-list-card">
+                <div class="text-bold20">Салават</div>
+                <p class="muted mt-12">
+                  Город с существенной коммунальной и промышленной нагрузкой на
+                  тепловые сети.
+                </p>
+              </div>
+              <div class="city-list-card">
+                <div class="text-bold20">Ишимбай</div>
+                <p class="muted mt-12">
+                  Важный элемент теплосетевого комплекса южной части республики.
+                </p>
+              </div>
+              <div class="city-list-card">
+                <div class="text-bold20">Нефтекамск и Агидель</div>
+                <p class="muted mt-12">
+                  Северо-западные точки присутствия, обеспечивающие устойчивую
+                  работу системы теплоснабжения.
+                </p>
+              </div>
+              <div class="city-list-card">
+                <div class="text-bold20">Благовещенск и Сибай</div>
+                <p class="muted mt-12">
+                  Дополняют географию присутствия компании в регионе.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <div class="eyebrow">развитие</div>
+              <div class="text-bold48">Этапы развития компании</div>
+            </div>
+            <p class="lead">
+              Развитие БашРТС связано с расширением географии присутствия,
+              эксплуатацией тепловых сетей и модернизацией коммунальной
+              инфраструктуры.
+            </p>
+          </div>
+          <div class="timeline reveal">
+            <div class="timeline-item">
+              <div class="timeline-dot " style="background-image:url('./assets/img/Развитие\ БашРТС_\ климат\ и\ инфраструктура\ 1.svg')"></div>
+              <div class="timeline-year">2005</div>
+              <p>
+                Создание ООО «БашРТС» и формирование единой базы для развития
+                распределительных тепловых сетей в республике.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot" style="background-image:url('./assets/img/Развитие\ БашРТС_\ климат\ и\ инфраструктура\ 2.svg')"></div>
+              <div class="timeline-year">2010+</div>
+              <p>
+                Расширение присутствия в городах Башкортостана и развитие
+                производственной и эксплуатационной базы.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot" style="background-image:url('./assets/img/Развитие\ БашРТС_\ климат\ и\ инфраструктура\ 3.svg')"></div>
+              <div class="timeline-year">2020</div>
+              <p>
+                Проведение модернизации, повышение надежности работы объектов и
+                совершенствование взаимодействия с потребителями.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot" style="background-image:url('./assets/img/Развитие\ БашРТС_\ климат\ и\ инфраструктура\ 4.svg')"></div>
+              <div class="timeline-year">сейчас</div>
+              <p>
+                БашРТС продолжает развивать инфраструктуру и клиентские сервисы
+                в сфере теплоснабжения.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <div class="eyebrow">инфраструктура</div>
+              <div class="text-bold48">
+                Производственная база и тепловые сети
+              </div>
+            </div>
+            <p class="lead">
+              Инфраструктура БашРТС определяет устойчивость теплоснабжения в
+              городах присутствия и играет важную роль в коммунальной системе
+              региона.
+            </p>
+          </div>
+          <div class="stats-grid reveal">
+            <div class="card metric-card pulse-card">
+              <div class="metric-label">Тепловые сети</div>
+              <div class="metric-value">
+                <span class="counter" data-target="1514">0</span> км
+              </div>
+              <div class="metric-foot">
+                эксплуатируемая протяженность тепловых сетей
+              </div>
+            </div>
+            <div class="card metric-card pulse-card">
+              <div class="metric-label">Котельные</div>
+              <div class="metric-value">
+                <span class="counter" data-target="27">0</span>
+              </div>
+              <div class="metric-foot">объекты теплоснабжения</div>
+            </div>
+            <div class="card metric-card pulse-card">
+              <div class="metric-label">ЦТП</div>
+              <div class="metric-value">
+                <span class="counter" data-target="305">0</span>
+              </div>
+              <div class="metric-foot">центральные тепловые пункты</div>
+            </div>
+            <div class="card metric-card pulse-card">
+              <div class="metric-label">Насосные станции</div>
+              <div class="metric-value">
+                <span class="counter" data-target="21">0</span>
+              </div>
+              <div class="metric-foot">обеспечение гидравлических режимов</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container feature-layout">
+          <div class="panel reveal">
+            <div class="eyebrow">производственная работа</div>
+            <div class="text-bold32">Эксплуатация, контроль и обслуживание</div>
+            <p class="muted mt-12">
+              Работа БашРТС связана с эксплуатацией оборудования, контролем
+              режимов теплоснабжения и обслуживанием объектов коммунальной
+              инфраструктуры.
+            </p>
+            <div class="kpi-strip mt-24">
+              <div class="kpi-chip">энергетика</div>
+              <div class="kpi-chip">инженерные объекты</div>
+              <div class="kpi-chip">горячая вода</div>
+              <div class="kpi-chip">эксплуатация</div>
+            </div>
+          </div>
+          <div
+            class="photo-wide reveal"
+           style="background-image: url('/assets/img/complex.jpg');">
+            <div class="photo-content">
+              <div class="text-bold32 _color-white">
+                Работа теплосетевого комплекса
+              </div>
+              <p>
+                Производственные процессы и эксплуатация объектов формируют
+                основу надежного теплоснабжения потребителей.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+     <footer class="footer">
+    <div class="container ">
+      <div class="footer-content">
+        <div class="brand">
+          <div class="brand-mark"></div>
+          <a class="brand" href="index.html">
+            <div class="logo"></div>
+          </a>
+          <div class="_m-left">
+            <div class="brand-title">БАШРТС</div>
+            <div class="brand-sub">официальная информация о компании</div>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="about.html">О компании</a>
+          <a href="clients.html">Клиентам</a>
+          <a href="cabinet.html">Личный кабинет</a>
+          <a href="clients.html#contacts">Контакты</a>
+        </div>
+      </div>
+  </footer>
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>

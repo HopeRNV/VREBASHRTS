@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Личный кабинет — БашРТС</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+  <div class="loader">
+    <div class="loader-card">
+      <div class="loader-mark"></div>
+      <div class="text-bold32">Личный кабинет</div>
+      <p>Открывается личный кабинет клиента: вход, начисления, платежи, передача показаний и уведомления.</p>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+  <div class="progress-bar"></div>
+  <div class="energy-particles"></div>
+  <div class="toast" id="toast"></div>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <div class="logo"></div>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="about.html">О компании</a>
+        <a href="clients.html">Клиентам</a>
+        <a href="cabinet.html" class="active">Личный кабинет</a>
+      </nav>
+      <div class="actions"><a href="clients.html#payment" class="btn btn-soft">Оплата</a><a href="#cabinetLogin"
+          class="btn btn-primary">Войти</a><button class="mobile-toggle" id="mobileToggle">☰</button></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="padding-top:70px" id="cabinetLogin">
+      <div class="container login-box reveal">
+        <div class="sidebar-card">
+          <div class="brand-mark"></div>
+          <div class="eyebrow" style="justify-content:center">личный кабинет</div>
+          <div class="text-bold48" style="max-width:none; text-align: center;">Вход для клиентов БашРТС</div>
+          <form class="form-grid" id="loginForm" style="max-width:380px;margin:24px auto 0">
+            <div class="field"><input type="text" placeholder="Лицевой счёт или телефон" required></div>
+            <div class="field"><input type="password" placeholder="Пароль или код" required></div>
+            <button class="btn btn-primary" type="submit">Войти в кабинет</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="cabinetApp" style="display:none;padding-top:50px">
+      <div class="container cabinet-shell">
+        <aside class="cabinet-sidebar reveal">
+          <div class="sidebar-card">
+            <div class="eyebrow">навигация</div>
+            <div class="text-bold32">Мой кабинет</div>
+            <p>В личном кабинете доступны основные сервисы для клиента: начисления, платежи, передача показаний приборов
+              учета и уведомления.</p>
+            <div class="sidebar-menu">
+              <div class="class">
+                <div class="iconn" style="background-image:url('./assets/img/overview.svg')"></div>
+                <a class=" active" href="#"> Обзор</a>
+              </div>
+              <div class="class">
+                <div class="iconn" style="background-image:url('./assets/img/payments.svg')"></div>
+                <a class=" active" href="#"> Платежи</a>
+              </div>
+              <div class="class">
+                <div class="iconn" style="background-image:url('./assets/img/meter.svg')"></div>
+                <a class=" active" href="#"> Показания</a>
+              </div>
+              <div class="class">
+                <div class="iconn" style="background-image:url('./assets/img/bill.svg')"></div>
+                <a class=" active" href="#"> Начисления</a>
+              </div>
+              <div class="class">
+                <div class="iconn" style="background-image:url('./assets/img/notifications.svg')"></div>
+                <a class=" active" href="#"> Уведомления</a>
+              </div>
+            </div>
+            <ul>
+              <li>
+                <div class="class">
+                  <div class="iconn" style="background-image:url('./assets/img/home.svg')"></div>
+                  <a class=" active" href="#"> Лицевой счёт: 0102457812</a>
+                </div>
+              </li>
+              <li>
+                <div class="class">
+                  <div class="iconn"  style="background-image:url('./assets/img/location.svg')">></div>
+                  <a class=" active" href="#"> Уфа, ул. Примерная, 12</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </aside>
+
+        <div class="cabinet-main">
+          <div class="dashboard-grid">
+            <article class="dash-card reveal">
+              <div class="eyebrow">баланс</div>
+              <h3>2 450 ₽</h3>
+              <p>Текущая сумма к оплате по лицевому счету.</p><a href="clients.html#payment"
+                class="link-more">Оплатить</a>
+            </article>
+            <article class="dash-card reveal" style="--delay:.06s">
+              <div class="eyebrow">дата платежа</div>
+              <h3>до 10 числа</h3>
+              <p>Напоминание о рекомендуемом сроке внесения платы за услуги.</p>
+            </article>
+            <article class="dash-card reveal" style="--delay:.12s">
+              <div class="eyebrow">состояние</div>
+              <div class="stat-ring" style="--deg:288deg"><b>80%</b></div>
+              <p>Личный кабинет активен, основные сервисы доступны пользователю.</p>
+            </article>
+          </div>
+
+          <div class="cards-2">
+            <article class="dash-card reveal">
+              <div class="eyebrow">потребление</div>
+              <h3>Начисления по периодам</h3>
+              <div class="chart">
+                <div class="bar" style="height:44%"><span>Янв</span></div>
+                <div class="bar" style="height:68%"><span>Фев</span></div>
+                <div class="bar" style="height:76%"><span>Мар</span></div>
+                <div class="bar" style="height:58%"><span>Апр</span></div>
+                <div class="bar" style="height:34%"><span>Май</span></div>
+                <div class="bar" style="height:22%"><span>Июн</span></div>
+              </div>
+            </article>
+            <article class="dash-card reveal" style="--delay:.08s">
+              <div class="eyebrow">история оплат</div>
+              <h3>Платежная дисциплина</h3>
+              <div class="spark">
+                <svg viewBox="0 0 300 140" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="sparkGrad" x1="0" x2="1">
+                      <stop offset="0%" stop-color="#2a8cff" />
+                      <stop offset="100%" stop-color="#ff6633" />
+                    </linearGradient>
+                  </defs>
+                  <path class="line"
+                    d="M10,110 C40,96 55,90 80,86 C106,82 123,52 146,50 C177,47 193,84 220,76 C248,68 262,42 290,28" />
+                  <circle cx="80" cy="86" r="5"></circle>
+                  <circle cx="146" cy="50" r="5"></circle>
+                  <circle cx="220" cy="76" r="5"></circle>
+                  <circle cx="290" cy="28" r="5"></circle>
+                </svg>
+              </div>
+            </article>
+          </div>
+
+          <div class="cards-2">
+            <article class="dash-card reveal">
+              <div class="eyebrow">передача показаний</div>
+              <h3>Передать данные прибора учета</h3>
+              <form class="form-grid" id="readingForm" style="margin-top:16px">
+                <div class="field"><input type="number" placeholder="Текущее значение" required></div>
+                <div class="field"><input type="text" placeholder="Комментарий"></div>
+                <button class="btn btn-primary" type="submit">Отправить передача показаний</button>
+              </form>
+            </article>
+            <article class="dash-card reveal" style="--delay:.08s">
+              <div class="eyebrow">уведомления</div>
+              <h3>Последние уведомления</h3>
+              <div class="notice-list" style="margin-top:16px">
+                <div class="notice"><strong>Начисление за месяц</strong><span>Сформировано новое начисление за расчетный
+                    период.</span></div>
+                <div class="notice"><strong>Плановые работы</strong><span>Опубликована информация о плановых работах на
+                    сетях.</span></div>
+                <div class="notice"><strong>История оплат</strong><span>Последний платеж успешно отражен в
+                    системе.</span></div>
+              </div>
+            </article>
+          </div>
+
+          <article class="dash-card reveal">
+            <div class="eyebrow">история операций</div>
+            <h3>Платежи и начисления</h3>
+            <div class="table-wrap" style="margin-top:18px">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Дата</th>
+                    <th>Операция</th>
+                    <th>Сумма</th>
+                    <th>Статус</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>10.03.2026</td>
+                    <td>Оплата услуг</td>
+                    <td>2 310 ₽</td>
+                    <td>Успешно</td>
+                  </tr>
+                  <tr>
+                    <td>01.03.2026</td>
+                    <td>Начисление за февраль</td>
+                    <td>2 450 ₽</td>
+                    <td>Выставлено</td>
+                  </tr>
+                  <tr>
+                    <td>10.02.2026</td>
+                    <td>Оплата услуг</td>
+                    <td>2 580 ₽</td>
+                    <td>Успешно</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container ">
+      <div class="footer-content">
+        <div class="brand">
+          <div class="brand-mark"></div>
+          <a class="brand" href="index.html">
+            <div class="logo"></div>
+          </a>
+          <div class="_m-left">
+            <div class="brand-title">БАШРТС</div>
+            <div class="brand-sub">официальная информация о компании</div>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="about.html">О компании</a>
+          <a href="clients.html">Клиентам</a>
+          <a href="cabinet.html">Личный кабинет</a>
+          <a href="clients.html#contacts">Контакты</a>
+        </div>
+      </div>
+  </footer>
+  <script src="assets/js/script.js"></script>
+</body>
+
+</html>
